@@ -62,6 +62,7 @@ export const login = async(req,res) =>{
     success:true,
     token,
     data:{
+      userId: user._id,
       userName:user.username,
       fullName: user.fullName,
       email:user.email,
